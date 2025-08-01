@@ -1,0 +1,89 @@
+{
+  "api_url": "http://localhost:8000",
+  "companies": [
+    {
+      "name": "Example Corporation",
+      "rag_id": "example_company",
+      "api_key": "dev-key-change-in-production",
+      "test_queries": [
+        "What is our return policy?",
+        "How do I contact customer support?",
+        "What are your business hours?",
+        "Do you offer warranties on your products?",
+        "What payment methods do you accept?"
+      ]
+    },
+    {
+      "name": "ABC Technology Inc",
+      "rag_id": "abc_tech",
+      "api_key": "abc-tech-key-2024",
+      "test_queries": [
+        "What products do we offer?",
+        "How do I make a warranty claim?",
+        "What is our shipping policy?",
+        "Do you provide technical support?",
+        "What are our core technologies?"
+      ]
+    },
+    {
+      "name": "XYZ Consulting Group",
+      "rag_id": "xyz_consulting",
+      "api_key": "xyz-consulting-key-456",
+      "test_queries": [
+        "What consulting services do we provide?",
+        "How do I schedule a consultation?",
+        "What are our hourly rates?",
+        "Do you offer remote consulting?",
+        "What industries do we serve?"
+      ]
+    },
+    {
+      "name": "Global Manufacturing Co",
+      "rag_id": "global_manufacturing",
+      "api_key": "global-mfg-key-789",
+      "test_queries": [
+        "What safety protocols should I follow?",
+        "How do I report a workplace incident?",
+        "What are our quality standards?",
+        "Where can I find the employee handbook?",
+        "What training programs are available?"
+      ]
+    },
+    {
+      "name": "TechCorp Solutions",
+      "rag_id": "techcorp_solutions",
+      "api_key": "techcorp-api-key-2024",
+      "test_queries": [
+        "What enterprise solutions do you offer?",
+        "How do I access technical support?",
+        "What are your cloud computing capabilities?",
+        "Do you provide implementation training?",
+        "What security measures do you have in place?"
+      ]
+    },
+    {
+      "name": "Green Valley Healthcare",
+      "rag_id": "green_valley_healthcare", 
+      "api_key": "healthcare-secure-key-456",
+      "test_queries": [
+        "How do I schedule an appointment?",
+        "What insurance plans do you accept?",
+        "What are your visiting hours?",
+        "How do I access my medical records?",
+        "What preventive care services do you offer?"
+      ]
+    },
+    {
+      "name": "Elite Legal Partners",
+      "rag_id": "elite_legal_partners",
+      "api_key": "legal-partners-key-789", 
+      "test_queries": [
+        "What legal services do you provide?",
+        "How do I schedule a consultation?",
+        "What are your hourly rates?",
+        "Do you handle corporate law matters?",
+        "What is your experience with litigation?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+﻿# ==============================================================================
+# AI/RAG PROJECT .gitignore
+# ==============================================================================
+
+# Storage and Vector Databases (IMPORTANT: These can be large!)
+storage/
+*.faiss
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+vectorstore/
+embeddings/
+indices/
+
+# Logs and temporary files
+*.log
+*.log.*
+logs/
+temp/
+tmp/
+.tmp/
+
+# ==============================================================================
+# PYTHON
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments (IMPORTANT: Don't commit these!)
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# PyTorch/ML model files (can be very large)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# ==============================================================================
+# NODE.JS / REACT
+# ==============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# ==============================================================================
+# ENVIRONMENT & SECRETS
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# API keys and configuration files with secrets
+*secret*
+*key*
+*token*
+*.pem
+*.key
+*.crt
+
+# ==============================================================================
+# IDE & EDITOR
+# ==============================================================================
+.vscode/
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# ==============================================================================
+# OPERATING SYSTEM
+# ==============================================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================================================
+# DOCKER & DEPLOYMENT
+# ==============================================================================
+.dockerignore
+docker-compose.override.yml
+
+# ==============================================================================
+# TESTING & COVERAGE
+# ==============================================================================
+.coverage
+.pytest_cache/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ==============================================================================
+# DOCUMENTATION
+# ==============================================================================
+docs/_build/
+site/

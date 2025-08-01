@@ -1,0 +1,78 @@
+# Authentication Configuration for Multi-Tenant RAG System
+# This file defines API keys and access permissions for different companies
+
+# Global settings
+global:
+  master_key: "dev-key-change-in-production"  # Master key with access to all companies
+  require_company_keys: false  # Set to true to enforce company-specific keys
+
+# Company-specific API keys and configurations
+companies:
+  example_company:
+    name: "Example Corporation"
+    api_key: "dev-key-change-in-production"  # Using master key for demo
+    description: "Demo company for testing RAG functionality"
+    contact_email: "admin@example.com"
+    
+  abc_tech:
+    name: "ABC Technology Inc"
+    api_key: "abc-tech-key-2024-secure"
+    description: "Technology company specializing in software solutions"
+    contact_email: "api@abctech.com"
+    
+  xyz_consulting:
+    name: "XYZ Consulting Group"
+    api_key: "xyz-consulting-key-456-secure"
+    description: "Professional consulting services"
+    contact_email: "support@xyzconsulting.com"
+    
+  global_manufacturing:
+    name: "Global Manufacturing Co"
+    api_key: "global-mfg-key-789-secure"
+    description: "Industrial manufacturing and safety solutions"
+    contact_email: "it@globalmfg.com"
+    
+  techcorp_solutions:
+    name: "TechCorp Solutions"
+    api_key: "techcorp-api-key-2024"
+    description: "Enterprise technology solutions and digital transformation"
+    contact_email: "api@techcorp.com"
+    
+  green_valley_healthcare:
+    name: "Green Valley Healthcare"
+    api_key: "healthcare-secure-key-456"
+    description: "Compassionate healthcare and patient services"
+    contact_email: "support@greenvalley.health"
+    
+  elite_legal_partners:
+    name: "Elite Legal Partners"
+    api_key: "legal-partners-key-789"
+    description: "Premium legal services and client advocacy"
+    contact_email: "contact@elitelegal.com"
+
+# Rate limiting per company (requests per minute)
+rate_limits:
+  default: 100
+  example_company: 200
+  abc_tech: 150
+  xyz_consulting: 100
+  global_manufacturing: 120
+
+# Feature flags per company
+features:
+  example_company:
+    advanced_search: true
+    custom_prompts: true
+    analytics: true
+  abc_tech:
+    advanced_search: true
+    custom_prompts: false
+    analytics: true
+  xyz_consulting:
+    advanced_search: false
+    custom_prompts: true
+    analytics: false
+  global_manufacturing:
+    advanced_search: true
+    custom_prompts: true
+    analytics: true
